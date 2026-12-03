@@ -1,0 +1,38 @@
+.rodape_site {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 5px solid #c98b8b;
+}
+
+.rodape_conteudo p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.rodape_conteudo strong {
+    font-size: 15px;
+}
+
+.icones_grandes,
+.icones_pequenos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.icones_grandes img,
+.icones_pequenos img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.icones_pequenos img {
+    width: 25px;
+    height: 25px;
+}

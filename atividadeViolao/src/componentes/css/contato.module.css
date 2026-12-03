@@ -1,0 +1,83 @@
+.contato_redes {
+    border-left: 20px solid #c98b8b;
+    border-right: 20px solid #c98b8b;
+    border-top: 15px solid #c98b8b;
+    background-color: #ffffff;
+    padding: 40px 50px;
+}
+
+.contato_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.formulario_contato {
+    flex: 1;
+}
+
+.formulario_contato label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.formulario_contato input,
+.formulario_contato textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-size: 13px;
+    outline: none;
+}
+
+.formulario_contato textarea {
+    margin-top: 10px;
+    resize: vertical;
+}
+
+.formulario_contato button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border: 1px solid #777;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+}
+
+.formulario_contato button:hover {
+    background-color: #e0e0e0;
+}
+
+.redes_sociais_destaque {
+    flex: 1;
+    text-align: center;
+}
+
+.redes_sociais_destaque h3 {
+    color: #000080;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.icones_grandes,
+.icones_pequenos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.icones_grandes img,
+.icones_pequenos img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    cursor: pointer;
+}

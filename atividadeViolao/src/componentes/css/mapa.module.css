@@ -1,0 +1,42 @@
+.localizacao_loja {
+    background-color: #c45b23;
+    padding: 50px;
+}
+
+.localizacao_conteudo {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.caixa_mapa {
+    flex: 1;
+    display: flex;
+    background-color: #eaeaea;
+}
+
+.caixa_mapa iframe {
+    width: 100%;
+    min-height: 250px;
+    border: none;
+}
+
+.caixa_texto_local {
+    flex: 1;
+    background-color: #b38b8b;
+    padding: 30px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.caixa_texto_local h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.caixa_texto_local p {
+    font-size: 15px;
+    line-height: 1.5;
+}

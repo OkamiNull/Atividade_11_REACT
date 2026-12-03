@@ -1,0 +1,38 @@
+.vitrine_produtos {
+    background-color: #f4f8fb;
+    padding: 40px 50px;
+}
+
+.grid_produtos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card_produto {
+    background-color: #ffffff;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card_produto img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.card_produto h3 {
+    font-size: 12px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.card_produto .preco {
+    color: #e30000;
+    font-size: 15px;
+    font-weight: bold;
+}
